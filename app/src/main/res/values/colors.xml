@@ -2,4 +2,17 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta editorial clara -->
+    <color name="bg_screen">#FAF6F0</color>
+    <color name="text_title">#1E3A5F</color>
+    <color name="text_primary">#1C2430</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#64748B</color>
+    <color name="input_tint">#1E3A5F</color>
+    <color name="btn_primary_bg">#1E3A5F</color>
+    <color name="btn_primary_text">#FFFFFFFF</color>
+    <color name="fab_forward_bg">#2A6F68</color>
+    <color name="fab_back_bg">#C45B46</color>
+    <color name="fab_icon_tint">#FFFFFFFF</color>
 </resources>

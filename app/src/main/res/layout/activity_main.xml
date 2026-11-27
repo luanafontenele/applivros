@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/bg_screen"
     tools:context=".MainActivity">
 
     <TextView
@@ -12,6 +13,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Cadastre um Livro"
+        android:textColor="@color/text_title"
         android:textSize="24dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -25,10 +27,13 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="420dp"
+        android:backgroundTint="@color/input_tint"
         android:ems="10"
         android:hint="Nome do Livro:"
         android:inputType="text"
         android:minHeight="48dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.427"
@@ -39,10 +44,13 @@
         android:id="@+id/edt_autor"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:backgroundTint="@color/input_tint"
         android:ems="10"
         android:hint="Nome do Autor:"
         android:inputType="text"
         android:minHeight="48dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.427"
@@ -55,6 +63,8 @@
         android:layout_width="133dp"
         android:layout_height="51dp"
         android:text="Cadastrar"
+        android:textColor="@color/btn_primary_text"
+        app:backgroundTint="@color/btn_primary_bg"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.42"
@@ -70,8 +80,10 @@
         android:layout_marginBottom="48dp"
         android:clickable="true"
         android:contentDescription="Mostrar_detalhes"
+        app:backgroundTint="@color/fab_forward_bg"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:srcCompat="@android:drawable/ic_menu_send" />
+        app:srcCompat="@android:drawable/ic_menu_send"
+        app:tint="@color/fab_icon_tint" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
